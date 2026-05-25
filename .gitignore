@@ -1,0 +1,15 @@
+build/
+
+# CMake local files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
